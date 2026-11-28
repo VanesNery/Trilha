@@ -1,61 +1,84 @@
 # Trilha de estudos e projetos
 
-Repositório pessoal para reunir exercícios, desafios e projetos desenvolvidos durante estudos de programação, com foco em Python e ferramentas relacionadas. O conteúdo vem de diferentes cursos e iniciativas, por isso cada pasta pode ter seus próprios requisitos e instruções.
+Repositório pessoal com exercícios, desafios e projetos desenvolvidos durante minha formação em tecnologia. Os conteúdos abrangem Python, bancos de dados, desenvolvimento web, TypeScript, agentes de IA e Harbour.
 
-## Conteúdo
+> Este repositório reúne materiais em diferentes etapas de aprendizado. Cada projeto pode utilizar versões, dependências e comandos próprios.
 
-### [`FIAP-Python/`](FIAP-Python/README.md)
+## Projetos e estudos
 
-Exercícios introdutórios de Python organizados por assunto: variáveis, estruturas lógicas e de dados, funções e manipulação de arquivos. A pasta tem um README próprio com exemplos de execução. Em geral, execute cada script separadamente com Python 3.
+### [FIAP-Python](FIAP-Python/README.md)
 
-### [`Trilha-DIO/`](Trilha-DIO/)
+Exercícios de Python com conceitos introdutórios e intermediários:
 
-Materiais e projetos da trilha de Python da DIO, organizados por módulo:
+- variáveis e entrada de dados;
+- estruturas lógicas e repetição;
+- listas, conjuntos e dicionários;
+- funções e argumentos;
+- arquivos de texto e JSON.
 
-- **06 — Gerenciamento de pacotes e boas práticas:** exemplos de organização e dependências com Poetry e Pipenv, além de desafios.
-- **07 — Banco de dados:** exercícios com SQLite, DB-API e transações.
-- **11 — Desenvolvimento de APIs com Flask:** projetos `dio_bank` e `dio_blog`. O blog inclui configuração Poetry e testes; consulte os READMEs de cada projeto antes de instalar dependências ou executar a aplicação.
-- **12 — Desenvolvimento full stack com Django:** arquivos de configuração Poetry para os estudos do módulo.
+Os scripts são independentes e podem ser executados diretamente com Python 3.
 
-### [`Desafio - Formatando_Dados_Em_Python/`](Desafio%20-%20Formatando_Dados_Em_Python/)
+### [Trilha-DIO](Trilha-DIO/)
 
-Scripts curtos de prática para formatação de datas, conversão de temperatura e separação de domínios.
+Materiais e aplicações desenvolvidos durante a trilha da DIO:
 
-### [`Bob IBM/Geo-Explorer/`](<Bob IBM/Geo-Explorer/README.md>)
+- [06 - Gerenciamento de pacotes e boas práticas](Trilha-DIO/06%20-%20Gerenciamento%20de%20pacotes%20e%20boas%20pr%C3%A1ticas/) — Poetry, Pipenv e organização de projetos Python.
+- [07 - Banco de dados](Trilha-DIO/07%20-%20Banco%20de%20dados/) — SQLite, DB-API, consultas e transações.
+- [11 - Desenvolvimento de APIs com Flask](Trilha-DIO/11%20-%20Desenvolvimento%20de%20APIs%20com%20Flask/) — projetos `dio_bank` e `dio_blog`.
+- [12 - Desenvolvimento fullstack com Django](Trilha-DIO/12%20-%20Desenvolvimento%20fullstack%20com%20Django/) — estudos e configuração de ambiente com Django e Poetry.
 
-Projeto didático em TypeScript que consulta um catálogo fictício de trilhas de aprendizagem, sugere planos e desafios, e expõe ferramentas por MCP. O README do projeto detalha instalação, execução, testes e limitações.
+O projeto [DIOBlog](Trilha-DIO/11%20-%20Desenvolvimento%20de%20APIs%20com%20Flask/dio_blog/README.md) possui documentação específica sobre banco de dados, autenticação JWT, migrations, testes e deploy.
 
-### [`dio-agent/`](dio-agent/README.md)
+### [Desafio - Formatando Dados em Python](Desafio%20-%20Formatando_Dados_Em_Python/)
 
-Agente de estudos da DIO, com instruções, documentação e skills para apoiar planejamento e aprendizagem em diferentes ambientes de agentes de IA. Consulte o README da pasta para configurar e utilizar o agente.
+Exercícios de formatação e manipulação de dados:
 
-## Tecnologias presentes
+- conversão de temperaturas;
+- formatação de datas;
+- separação de domínios de e-mail.
 
-- Python e gerenciamento de ambientes/dependências com Poetry e Pipenv
-- SQLite
+### [Geo-Explorer](<Bob IBM/Geo-Explorer/README.md>)
+
+Projeto didático em TypeScript desenvolvido para um desafio da DIO. Consulta um catálogo fictício de trilhas, gera planos e desafios de estudo e disponibiliza ferramentas por Model Context Protocol (MCP).
+
+Consulte o [README do projeto](<Bob IBM/Geo-Explorer/README.md>) para requisitos, instalação, testes e modos de execução.
+
+### [DIO Agent](dio-agent/README.md)
+
+Agente de estudos para auxiliar no planejamento de aprendizagem da DIO. Inclui persona, conhecimentos, documentação e skills para vários ambientes de agentes de IA.
+
+### [Estudos de Harbour](xHarbour/README.md)
+
+Exercícios em Harbour, uma implementação da linguagem xBase, com exemplos de funções, parâmetros, hashes, compilação e execução.
+
+## Tecnologias
+
+- Python
 - Flask e Django
-- TypeScript, Node.js e npm
+- SQLAlchemy e SQLAlchemy ORM
+- SQLite e PostgreSQL
+- Poetry e Pipenv
+- TypeScript e Node.js
 - Model Context Protocol (MCP)
+- Harbour/xHarbour
 - Git e GitHub
-
-Cada projeto define suas próprias versões e comandos. Consulte os arquivos `README.md`, `pyproject.toml`, `Pipfile` ou `package.json` na respectiva pasta antes de executá-lo. Não existe um único comando de instalação ou de testes que cubra todo o repositório.
 
 ## Como começar
 
-Clone o repositório e entre na pasta:
+Clone o repositório:
 
 ```bash
-git clone <URL_DO_REPOSITORIO>
+git clone https://github.com/VanesNery/Trilha.git
 cd Trilha
 ```
 
-Depois, escolha um projeto e siga as instruções locais. Por exemplo, para executar um exercício simples de Python:
+Escolha uma área e siga a documentação da pasta. Para executar um exemplo básico:
 
 ```bash
 python3 FIAP-Python/entendendoVariaveis/boas_vindas.py
 ```
 
-Para o Geo-Explorer, entre na pasta do projeto e siga o fluxo documentado em seu README:
+Para o Geo-Explorer:
 
 ```bash
 cd "Bob IBM/Geo-Explorer"
@@ -63,22 +86,28 @@ npm install
 npm test
 ```
 
-Projetos Flask, Django e exercícios que acessam arquivos ou bancos de dados podem exigir configuração ou execução a partir de suas próprias pastas. Veja a documentação local para evitar caminhos ou dependências incorretos.
+Os projetos Python podem ter ambientes virtuais ou gerenciadores de dependência próprios. Consulte os arquivos `README.md`, `pyproject.toml` ou `Pipfile.lock` antes da instalação.
 
 ## Organização
 
 ```text
 Trilha/
-├── FIAP-Python/                         # Exercícios Python da FIAP
-├── Trilha-DIO/                          # Módulos e projetos da trilha DIO
-├── Desafio - Formatando_Dados_Em_Python/ # Exercícios de formatação
-├── Bob IBM/Geo-Explorer/                # Projeto TypeScript e MCP
-├── dio-agent/                           # Agente de estudos e skills
-└── README.md                            # Visão geral do repositório
+├── FIAP-Python/
+├── Trilha-DIO/
+│   ├── 06 - Gerenciamento de pacotes e boas práticas/
+│   ├── 07 - Banco de dados/
+│   ├── 11 - Desenvolvimento de APIs com Flask/
+│   └── 12 - Desenvolvimento fullstack com Django/
+├── Desafio - Formatando_Dados_Em_Python/
+├── Bob IBM/
+│   └── Geo-Explorer/
+├── dio-agent/
+├── xHarbour/
+└── README.md
 ```
 
 ## Objetivo
 
-Manter os registros de estudo e projetos em um só lugar, documentando cada iniciativa no contexto em que foi criada. O repositório é voltado ao aprendizado; os projetos podem estar em estágios diferentes de conclusão e devem ser avaliados individualmente.
+Centralizar registros de estudo e projetos em um só lugar, mantendo a documentação próxima ao código. Os materiais representam meu progresso técnico e podem evoluir ou ter soluções de níveis diferentes de maturidade.
 
-Author by Vanessa Nery
+**Autora:** Vanessa Nery
