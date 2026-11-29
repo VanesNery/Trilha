@@ -21,6 +21,7 @@ venv-1/
 
 # Harbour
 *.exe
+*.exec
 *.o
 *.obj
 *.ppo
