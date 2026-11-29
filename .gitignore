@@ -19,11 +19,7 @@ venv-1/
 .idea/
 *.db
 
-# Harbour
-*.exe
-*.exec
-*.o
-*.obj
-*.ppo
-*.bak
-*.log
+# Harbour - executaveis compilados
+/xHarbour/3-modulo-constantes-variaveis/*
+!/xHarbour/3-modulo-constantes-variaveis/*.prg
+!/xHarbour/3-modulo-constantes-variaveis/README.md
