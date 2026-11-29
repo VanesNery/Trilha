@@ -18,3 +18,11 @@ venv-1/
 .vscode/
 .idea/
 *.db
+
+# Harbour
+*.exe
+*.o
+*.obj
+*.ppo
+*.bak
+*.log
