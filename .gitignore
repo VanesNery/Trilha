@@ -20,6 +20,6 @@ venv-1/
 *.db
 
 # Harbour - executaveis compilados
-/xHarbour/3-modulo-constantes-variaveis/*
-!/xHarbour/3-modulo-constantes-variaveis/*.prg
-!/xHarbour/3-modulo-constantes-variaveis/README.md
+/xHarbour/*
+!/xHarbour/*.prg
+!/xHarbour/README.md
